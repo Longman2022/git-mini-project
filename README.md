@@ -10,3 +10,7 @@ This project demonstrates basic Git and
 - Work with Github
 - Create pull requests
 
+## Progress
+
+I am learning version control as part of my DevOps engineering training.
+
