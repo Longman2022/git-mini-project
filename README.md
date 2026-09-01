@@ -1,13 +1,13 @@
-# Git Mini Project
+# Git Mini Project 
 
- This project demonstrates basic Git and 
+This project demonstrates basic Git and 
 
-## Learning Goals
+## Learning Goals 
 
 - Create Git repositories
 - work with branches
-- Make and manage changes 
-- Work with Github
+- make and manage changes
+- Work with GitHub
 - Create pull requests
 
 ## Progress
